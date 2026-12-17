@@ -143,6 +143,7 @@ def edit_job(job_id):
     return render_template("edit.html", job=job)
 
 
+create_table()
+
 if __name__ == "__main__":
-    create_table()
     app.run(debug=True)
