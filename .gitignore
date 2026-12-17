@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+jobs.db
+.venv/
+venv/
+.env
